@@ -76,23 +76,24 @@
   <h1>Hero Fly Privacy Policy</h1>
   <div class="dates">
     Effective: November 29, 2026<br>
-    Last updated: November 29, 2026
+    Last updated: December 9, 2026
   </div>
 
   <h2>Overview</h2>
   <p>This Privacy Policy describes the data collection and use practices specific to <strong>Hero Fly by Slafiy</strong> (package <em>com.slafiy.herofly</em>). For general Slafiy privacy principles that apply across all our apps, see our <a href="/privacy">main Privacy Policy</a>.</p>
 
   <div class="highlight">
-    <strong>Summary:</strong> Hero Fly needs no registration, no email address and no password. The game creates an anonymous player ID so your progress can be saved online, shows ads supplied by Google AdMob, and collects anonymous usage and crash data to help us fix problems.
+    <strong>Summary:</strong> Hero Fly needs no registration, no email address and no password. The game creates a player ID so your progress can be saved online. If your device is signed in to Google Play Games or Apple Game Center, the ID is linked to that gaming account so your progress can follow you to a new device. The game also shows ads supplied by Google AdMob and collects anonymous usage and crash data to help us fix problems.
   </div>
 
   <h2>Information We Collect</h2>
 
-  <h3>1. Anonymous Player ID</h3>
-  <p>When the game starts, Google Firebase Authentication creates an <strong>anonymous</strong> player ID for your installation. It is a random identifier. We do not ask for or receive your name, email address, phone number or any social account.</p>
+  <h3>1. Player ID and Game Account Sign-In</h3>
+  <p>When the game starts, Google Firebase Authentication creates an <strong>anonymous</strong> player ID for your installation. It is a random identifier. We do not ask for or receive your name, email address or phone number.</p>
+  <p>If your device is signed in to <strong>Google Play Games</strong> (Android) or <strong>Apple Game Center</strong> (iOS), the game signs in with that gaming account automatically and links your player ID to it. In that case Firebase Authentication receives your Play Games or Game Center <strong>player identifier</strong> and may receive the public gamer name of that account. This lets your progress be restored after a reinstall or on another device signed in to the same account. We do not receive your email address, real name, friends list or any other data from your Google or Apple account. If you are not signed in to either service, the game keeps using the anonymous ID.</p>
 
   <h3>2. Game Profile and Progress</h3>
-  <p>So that your progress is not lost, the following is stored under your anonymous player ID in Google Firebase Realtime Database:</p>
+  <p>So that your progress is not lost, the following is stored under your player ID in Google Firebase Realtime Database:</p>
   <ul>
     <li>The nickname you choose in the game</li>
     <li>Levels unlocked, stars and best score for each level, total score</li>
@@ -150,7 +151,7 @@
 
   <h2>How We Use Your Information</h2>
   <ul>
-    <li>To save your progress online</li>
+    <li>To save your progress online and restore it on a device signed in to the same Play Games or Game Center account</li>
     <li>To show the leaderboard</li>
     <li>To deliver in-app purchases and rewards</li>
     <li>To show advertisements</li>
@@ -164,8 +165,9 @@
   <ul>
     <li><strong>Google Firebase</strong> (Authentication, Realtime Database, Analytics, Crashlytics) — <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a></li>
     <li><strong>Google AdMob</strong> — for displaying advertisements. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank">how Google uses information from sites and apps that use our services</a>.</li>
-    <li><strong>Google Play Services</strong> (Android) — for Play Billing</li>
+    <li><strong>Google Play Services</strong> (Android) — for Play Billing and Google Play Games sign-in</li>
     <li><strong>Apple App Store</strong> (iOS) — for in-app purchases</li>
+    <li><strong>Apple Game Center</strong> (iOS) — for game account sign-in</li>
     <li><strong>Unity</strong> — the game engine and its in-app purchasing library. See the <a href="https://unity.com/legal/privacy-policy" target="_blank">Unity Privacy Policy</a>.</li>
   </ul>
 
