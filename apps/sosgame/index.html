@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOS Game — Slafiy</title>
+<meta name="description" content="A modern, multiplayer twist on the classic SOS game.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://slafiy.com/apps/sosgame/">
+<meta property="og:site_name" content="Slafiy">
+<meta property="og:title" content="SOS Game — Slafiy">
+<meta property="og:description" content="A modern, multiplayer twist on the classic SOS game.">
+<meta property="og:image" content="https://slafiy.com/assets/icons/sosgame.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/assets/icons/sosgame.png">
+<style>
+html,body{margin:0;height:100%;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b1020;color:#f3f5fb}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 20px;box-sizing:border-box;text-align:center}
+img{width:144px;height:144px;border-radius:32px;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+h1{font-size:2rem;margin:24px 0 8px}
+p{max-width:28rem;margin:0 0 28px;line-height:1.5;color:#c3c9db}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+a.btn{display:inline-block;padding:14px 26px;border-radius:14px;background:#f3f5fb;color:#0b1020;font-weight:700;text-decoration:none}
+a.btn:hover,a.btn:focus-visible{background:#fff;outline:2px solid #7aa2ff;outline-offset:2px}
+a.more{margin-top:32px;color:#9fb4ff;text-decoration:none}
+a.more:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<main>
+<img src="/assets/icons/sosgame.png" alt="SOS Game">
+<h1>SOS Game</h1>
+<p id="desc">A modern, multiplayer twist on the classic SOS game.</p>
+<div class="btns">
+<a class="btn" href="https://apps.apple.com/app/sos-game-by-slafiy/id6766068765">App Store</a>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.slafiy.sosgame">Google Play</a>
+</div>
+<a class="more" id="more" href="/#apps">More apps by Slafiy</a>
+</main>
+<script>
+if ((navigator.language || '').toLowerCase().indexOf('tr') === 0) {
+  document.documentElement.lang = 'tr';
+  document.getElementById('desc').textContent = 'Klasik SOS oyununun modern ve çok oyunculu versiyonu.';
+  document.getElementById('more').textContent = "Slafiy'in diğer uygulamaları";
+}
+</script>
+</body>
+</html>
